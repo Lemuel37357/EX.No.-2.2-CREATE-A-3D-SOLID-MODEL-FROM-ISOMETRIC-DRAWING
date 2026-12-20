@@ -17,6 +17,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 1. First, open the CAD software and create a new Part File (.prt or .sldprt).
 2. Set the unit system to MMGS (Millimeter, Gram, Second).
 
+![Procedure 1](images/proc_1.png)
+
 ### Step 2: Modeling the Base Plate
 1. Select the Top Plane and open a new sketch.
 2. Draw two circles with a diameter of 16 mm (Ø16), keeping them equally spaced along the centre axis.
@@ -24,11 +26,15 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 4. Connect the outer arcs using tangent lines to form the slot-shaped base outline.
 5. Finally, use the Extrude Boss/Base command to extrude the sketch upwards to a height of 8 mm.
 
+![Procedure 2](images/proc_2.png)
+
 ### Step 3: Modeling the Vertical Block
 1. Select the top surface of the base plate and create a new sketch.
 2. Draw a rectangle with a width of 40 mm and a thickness of 10 mm.
 3. Set the height of the vertical block to 32 mm above the base plate.
 4. Apply Extrude Boss/Base to create the solid vertical support.
+
+![Procedure 3](images/proc_3.png)
 
 ### Step 4: Creating the Triangular Support Rib (Stiffener)
 1. Select the Right Plane or the centre symmetry plane of the part.
@@ -36,6 +42,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3. Select the Rib Feature or Extrude Mid-Plane option.
 4. Set the rib thickness to 12 mm.
 5. Click OK to create the triangular support rib.
+
+![Procedure 4](images/proc_4.png)
 
 ### Step 5: Modeling the Upper Cantilever Arm
 1. Select the front face of the vertical block and create a new sketch.
